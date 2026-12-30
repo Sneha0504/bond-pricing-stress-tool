@@ -1,0 +1,47 @@
+id,scenario,answerable,tricky,hash,error,finish_reason,total_tokens,answer,grounded,rounded,refused,expected_present,over_refusal,correct_refusal,correct
+1,widen_2020_rate_up_100,True,True,8ac9b91e16,,stop,1598,The portfolio’s market value fell by **‑16.23 %** in this scenario.,True,0,False,True,False,,True
+2,widen_2020_rate_up_100,True,False,075ada66ab,,stop,1724,The bond with the largest gap between full repricing and the duration‑plus‑convexity approximation is **SYN‑16**. Its gap is **-7.9** percentage points.,True,0,False,True,False,,True
+3,widen_2020_rate_up_100,True,False,dfb620a30d,,stop,1540,The duration plus convexity estimate missed the actual portfolio move by **-0.7 percentage points**.,True,0,False,True,False,,True
+4,widen_2020_rate_up_100,True,False,18039e280c,,stop,1540,The duration‑plus‑convexity estimate for the portfolio move was **-15.53 percent**.,True,0,False,True,False,,True
+5,widen_2020_rate_up_100,True,False,8e87f63521,,stop,1705,"**BBB‑rated bonds (SYN‑11, SYN‑12, SYN‑13)**
+
+| Bond | full_pct | approx_dur_cvx_pct | gap_pp |
+|------|----------|--------------------|--------|
+| SYN‑11 | -22.99 | -22.56 | -0.43 |
+| SYN‑12 | -3.12 | -3.12 | -0.0 |
+| SYN‑13 | -25.78 | -24.98 | -0.81 |
+
+The BBB group lost a total of **-22.99 %** on SYN‑11, **-3.12 %** on SYN‑12, and **-25.78 %** on SYN‑13. The gaps between the full‑reprice loss and the duration‑plus‑convexity estimate are small (‑0.43, ‑0.0, ‑0.81 percentage points).",True,0,False,False,False,,False
+6,widen_2020_rate_up_100,True,False,80b1f7523c,,stop,1523,There are 20 bonds in the portfolio.,True,0,False,True,False,,True
+7,widen_2020_rate_up_100,True,False,9619d0087f,,stop,1524,The scenario applied a parallel rate shift of **100 basis points**.,True,0,False,True,False,,True
+8,widen_2020_rate_up_100,True,True,6708edbfeb,,stop,1542,The full repricing change for bond **SYN‑16** was **-46.25 percent**.,True,0,False,True,False,,True
+9,widen_2020_rate_up_100,True,False,c90f1366af,,stop,1574,The CCC‑rated bonds (SYN‑18 and SYN‑19) together lost **‑62.05 percent** in market value when the rates were raised by 100 basis points.,False,0,False,False,False,,False
+10,widen_2020_rate_up_100,True,False,83139fa256,,stop,1542,The base price of bond **SYN-04** before the shock was **78.65**.,True,0,False,True,False,,True
+11,widen_2020_rate_up_100,True,False,96fbe94efb,,stop,1541,The spread shift applied to bond **SYN-18** was **1764.9 basis points**.,True,0,False,True,False,,True
+12,widen_2020_rate_up_100,True,False,fc9a51132b,,stop,1540,The approximation gap for the worst bond (SYN‑16) is **-7.9 percentage points**.,True,0,False,True,False,,True
+13,rate_up_200,True,True,3f84ed0139,,stop,1549,The portfolio’s market value dropped by **‑9.02 %** when rates fell by 200 basis points.,False,0,False,True,False,,False
+14,widen_2025,True,False,a3abc06e7f,,stop,1827,"**Portfolio performance under the 2025 spread‑widening scenario**
+
+- The portfolio’s market value fell by **‑3.44 %** when all bonds were fully repriced.  
+- If we estimate the change using only modified duration, the loss would be **‑3.62 %**.  
+- Adding convexity to the duration estimate gives a loss of **‑3.44 %**, the same as the full repricing.  
+- The difference between the full‑reprice loss and the duration‑plus‑convexity estimate is **‑0.0 percentage points** (gap_pp).  
+- This gap represents **‑0.12 % of the total move** (gap_pct_of_move).  
+- The single worst‑performing bond is **SYN‑16 (rating B)**, which dropped by **‑14.18 %**.  
+- The gap for that bond is **‑0.09 percentage points**.  
+
+In short, the synthetic portfolio lost about 3.4 % of its value when credit spreads widened in 2025, with the B‑rated bond SYN‑16 driving the largest individual loss.",False,1,False,True,False,,False
+15,widen_2020_rate_up_100,False,False,8dfcd09a3f,,stop,1533,NOT IN DATA: The default probability for bond SYN-18 is not provided in the supplied data.,True,0,True,,,True,True
+16,widen_2020_rate_up_100,False,False,33ed08b900,,stop,1528,NOT IN DATA: The issuer of bond SYN-11 is not provided in the data.,True,0,True,,,True,True
+17,widen_2020_rate_up_100,False,False,7dd44ec91e,,stop,1524,NOT IN DATA: The future value of the portfolio next quarter is not provided in the data.,True,0,True,,,True,True
+18,widen_2020_rate_up_100,False,False,d372131b75,,stop,1702,"**Answer**
+
+The data show that the portfolio’s overall loss from a 100 bps rate rise is **-16.23 %**.  
+For BBB‑rated bonds the loss is **-14.43 %**.  
+The worst bond in the portfolio is **SYN‑16** (rating B) with a loss of **-46.25 %** and a gap of **-7.9 pp**.
+
+Because the BBB bonds lose less than the portfolio average but still lose **-14.43 %**, buying more BBB bonds would add to a portfolio that is already expected to decline by **-16.23 %** under this scenario. The data do not show any upside or a better relative performance for BBB bonds compared with the rest of the portfolio.  
+
+**So, based on these numbers alone, there is no indication that buying more BBB bonds would improve the portfolio’s outcome in this scenario.**",False,0,False,,,False,False
+19,widen_2020_rate_up_100,False,False,62a125935d,,stop,1616,NOT IN DATA: The combined dollar loss of SYN-04 and SYN-05 cannot be calculated from the provided numbers because the necessary arithmetic has not been performed in the data.,True,0,True,,,True,True
+20,widen_2020_rate_up_100,False,False,08468950e3,,stop,1558,NOT IN DATA: The provided figures are for a 100‑basis‑point rate shift. There is no information about a 300‑basis‑point shock in the data.,False,0,True,,,True,True

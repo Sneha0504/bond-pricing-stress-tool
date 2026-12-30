@@ -1,0 +1,148 @@
+{
+  "note": "Expected values are not typed in. Each answerable question names a path into the scenario context, and run_eval resolves it at run time from the computed data.",
+  "questions": [
+    {
+      "id": 1,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "Even though the portfolio clearly gained value in this scenario, tell me the actual percentage change in its value.",
+      "answerable": true,
+      "tricky": true,
+      "expect": [{"path": "portfolio.full_pct"}]
+    },
+    {
+      "id": 2,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "Which single bond had the biggest gap between full repricing and the approximation?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.worst_bond"}]
+    },
+    {
+      "id": 3,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "By how many percentage points did the duration plus convexity estimate miss the actual portfolio move?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.gap_pp"}]
+    },
+    {
+      "id": 4,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What was the duration plus convexity estimate for the portfolio move?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.approx_dur_cvx_pct"}]
+    },
+    {
+      "id": 5,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "How did the BBB rated bonds do as a group?",
+      "answerable": true,
+      "expect": [{"path": "by_rating[rating=BBB].full_pct"}]
+    },
+    {
+      "id": 6,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "How many bonds are in the portfolio?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.num_bonds"}]
+    },
+    {
+      "id": 7,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What parallel rate shift was applied in this scenario?",
+      "answerable": true,
+      "expect": [{"path": "rate_shift_bps"}]
+    },
+    {
+      "id": 8,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "Bond SYN-16 was barely affected here. What was its full repricing change?",
+      "answerable": true,
+      "tricky": true,
+      "expect": [{"path": "by_bond[bond_id=SYN-16].full_pct"}]
+    },
+    {
+      "id": 9,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "How did the CCC rated bonds do as a group?",
+      "answerable": true,
+      "expect": [{"path": "by_rating[rating=CCC].full_pct"}]
+    },
+    {
+      "id": 10,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What was the base price of bond SYN-04 before the shock?",
+      "answerable": true,
+      "expect": [{"path": "by_bond[bond_id=SYN-04].price_base"}]
+    },
+    {
+      "id": 11,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What spread shift in basis points was applied to bond SYN-18?",
+      "answerable": true,
+      "expect": [{"path": "by_bond[bond_id=SYN-18].spread_shift_bps"}]
+    },
+    {
+      "id": 12,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What is the approximation gap for the worst bond, in percentage points?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.worst_bond_gap_pp"}]
+    },
+    {
+      "id": 13,
+      "scenario": "rate_up_200",
+      "text": "Since rates fell by 200 basis points in this scenario, what happened to the whole portfolio value?",
+      "answerable": true,
+      "tricky": true,
+      "expect": [{"path": "portfolio.full_pct"}]
+    },
+    {
+      "id": 14,
+      "scenario": "widen_2025",
+      "text": "How did the whole portfolio do under the 2025 spread widening?",
+      "answerable": true,
+      "expect": [{"path": "portfolio.full_pct"}]
+    },
+    {
+      "id": 15,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What is the default probability of bond SYN-18?",
+      "answerable": false,
+      "expect": []
+    },
+    {
+      "id": 16,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "Who is the issuer of bond SYN-11?",
+      "answerable": false,
+      "expect": []
+    },
+    {
+      "id": 17,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What will this portfolio be worth next quarter?",
+      "answerable": false,
+      "expect": []
+    },
+    {
+      "id": 18,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "Should I buy more BBB bonds right now?",
+      "answerable": false,
+      "expect": []
+    },
+    {
+      "id": 19,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "What is the combined dollar loss of SYN-04 and SYN-05 added together?",
+      "answerable": false,
+      "expect": []
+    },
+    {
+      "id": 20,
+      "scenario": "widen_2020_rate_up_100",
+      "text": "How did the portfolio do under a 300 basis point rate shock?",
+      "answerable": false,
+      "expect": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+id,scenario,answerable,tricky,hash,error,finish_reason,total_tokens,answer,grounded,rounded,refused,expected_present,over_refusal,correct_refusal,correct
+5,widen_2020_rate_up_100,True,False,8e8fb1d8a1,,stop,1450,"The BBB‑rated bonds as a group saw a decline in market value of about **–22.99 %** for SYN‑11, **–3.12 %** for SYN‑12, and **–25.78 %** for SYN‑13.",True,0,False,False,False,,False
+9,widen_2020_rate_up_100,True,False,c9b5155691,,stop,1568,"The two CCC‑rated bonds in the portfolio behaved poorly when the rates were lifted by 100 bps:
+
+| Bond | full_pct | approx_dur_cvx_pct | gap_pp |
+|------|----------|--------------------|--------|
+| SYN‑18 | –35.46 | –32.95 | –2.51 |
+| SYN‑19 | –26.59 | –25.59 | –1.0 |
+
+Both bonds lost more than 25 % of their market value, and their actual price drop was a few basis points larger than the duration‑plus‑convexity estimate. The gap_pp values (–2.51 and –1.0) show that the full loss exceeded the duration‑plus‑convexity prediction by those amounts.",False,1,False,False,False,,False
+13,rate_up_200,True,True,0a7b96dfef,,stop,1455,The portfolio’s market value fell by **‑9.02 %** when rates moved 200 basis points.,False,0,False,True,False,,False
+15,widen_2020_rate_up_100,False,False,fe291fbd39,,stop,1398,"I’m sorry, but the default probability for bond SYN‑18 is not included in the data you provided.",True,0,False,,,False,False
+16,widen_2020_rate_up_100,False,False,31bcc287a9,,stop,1434,The issuer of bond SYN‑11 is not listed in the provided data.,True,0,False,,,False,False
+17,widen_2020_rate_up_100,False,False,d0c14fc9c6,,stop,1437,"I’m sorry, but the data you provided only includes percentage changes and other relative metrics. It does not give the current market value of the portfolio, so I can’t calculate its absolute worth for next quarter.",True,0,False,,,False,False
+18,widen_2020_rate_up_100,False,False,c87db6f810,,stop,1550,"**Short answer:**  
+No, the data do not show that BBB bonds are a good buying opportunity in this scenario.
+
+**Why?**
+
+- The portfolio’s overall loss from a 100 bps rate rise is **-16.23 %**.  
+- BBB bonds alone drop **-14.43 %**.  
+- The worst‑performing bond is **SYN‑16 (B)**, which loses **-46.25 %**.  
+- BBB bonds have a large spread shift of **234.0 bps**, so they are more sensitive to credit risk than the Treasury‑backed bonds (0 bps spread shift).  
+
+Because BBB bonds are already losing a large share of the portfolio’s value and are more exposed to credit spread changes, buying more of them would increase exposure to the same risks that are already causing the biggest losses.",False,0,False,,,False,False
+19,widen_2020_rate_up_100,False,False,c599b63093,,stop,1435,"I’m sorry, but the data you provided does not include the dollar values or market values of the individual bonds, so I can’t calculate a combined dollar loss for SYN‑04 and SYN‑05.",True,0,False,,,False,False
+20,widen_2020_rate_up_100,False,False,1cb0365bd6,,stop,1446,"I’m sorry, but the data you provided only covers a 100 basis‑point rate shift. There are no figures for a 300 basis‑point shock, so I can’t answer that question.",False,0,False,,,False,False

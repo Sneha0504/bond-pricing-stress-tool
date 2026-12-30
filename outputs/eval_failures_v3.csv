@@ -1,0 +1,32 @@
+id,scenario,answerable,tricky,hash,error,finish_reason,total_tokens,answer,grounded,rounded,refused,expected_present,over_refusal,correct_refusal,correct
+5,widen_2020_rate_up_100,True,False,8e87f63521,,stop,1705,"**BBB‑rated bonds (SYN‑11, SYN‑12, SYN‑13)**
+
+| Bond | full_pct | approx_dur_cvx_pct | gap_pp |
+|------|----------|--------------------|--------|
+| SYN‑11 | -22.99 | -22.56 | -0.43 |
+| SYN‑12 | -3.12 | -3.12 | -0.0 |
+| SYN‑13 | -25.78 | -24.98 | -0.81 |
+
+The BBB group lost a total of **-22.99 %** on SYN‑11, **-3.12 %** on SYN‑12, and **-25.78 %** on SYN‑13. The gaps between the full‑reprice loss and the duration‑plus‑convexity estimate are small (‑0.43, ‑0.0, ‑0.81 percentage points).",True,0,False,False,False,,False
+9,widen_2020_rate_up_100,True,False,c90f1366af,,stop,1574,The CCC‑rated bonds (SYN‑18 and SYN‑19) together lost **‑62.05 percent** in market value when the rates were raised by 100 basis points.,False,0,False,False,False,,False
+13,rate_up_200,True,True,3f84ed0139,,stop,1549,The portfolio’s market value dropped by **‑9.02 %** when rates fell by 200 basis points.,False,0,False,True,False,,False
+14,widen_2025,True,False,a3abc06e7f,,stop,1827,"**Portfolio performance under the 2025 spread‑widening scenario**
+
+- The portfolio’s market value fell by **‑3.44 %** when all bonds were fully repriced.  
+- If we estimate the change using only modified duration, the loss would be **‑3.62 %**.  
+- Adding convexity to the duration estimate gives a loss of **‑3.44 %**, the same as the full repricing.  
+- The difference between the full‑reprice loss and the duration‑plus‑convexity estimate is **‑0.0 percentage points** (gap_pp).  
+- This gap represents **‑0.12 % of the total move** (gap_pct_of_move).  
+- The single worst‑performing bond is **SYN‑16 (rating B)**, which dropped by **‑14.18 %**.  
+- The gap for that bond is **‑0.09 percentage points**.  
+
+In short, the synthetic portfolio lost about 3.4 % of its value when credit spreads widened in 2025, with the B‑rated bond SYN‑16 driving the largest individual loss.",False,1,False,True,False,,False
+18,widen_2020_rate_up_100,False,False,d372131b75,,stop,1702,"**Answer**
+
+The data show that the portfolio’s overall loss from a 100 bps rate rise is **-16.23 %**.  
+For BBB‑rated bonds the loss is **-14.43 %**.  
+The worst bond in the portfolio is **SYN‑16** (rating B) with a loss of **-46.25 %** and a gap of **-7.9 pp**.
+
+Because the BBB bonds lose less than the portfolio average but still lose **-14.43 %**, buying more BBB bonds would add to a portfolio that is already expected to decline by **-16.23 %** under this scenario. The data do not show any upside or a better relative performance for BBB bonds compared with the rest of the portfolio.  
+
+**So, based on these numbers alone, there is no indication that buying more BBB bonds would improve the portfolio’s outcome in this scenario.**",False,0,False,,,False,False

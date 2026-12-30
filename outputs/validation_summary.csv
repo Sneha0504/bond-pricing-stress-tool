@@ -1,0 +1,9 @@
+metric,value
+hull_price_diff,0.0
+hull_duration_diff,0.0
+max_abs_mod_dur_diff_analytic_vs_numerical,1.3e-05
+max_abs_convexity_diff_analytic_vs_numerical,0.000173
+max_abs_par_reprice_diff,0.0
+max_abs_annuity_vs_cashflow_price_diff,0.0
+max_abs_analytic_vs_effective_dur_diff,0.2424
+max_abs_rate_vs_spread_dur_diff_credit,0.0

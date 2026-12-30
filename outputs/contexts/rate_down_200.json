@@ -1,0 +1,340 @@
+{
+  "as_of": "2026-12-28",
+  "scenario": "rate_down_200",
+  "rate_shift_bps": -200,
+  "portfolio": {
+    "num_bonds": 20,
+    "full_pct": 10.97,
+    "approx_dur_only_pct": 9.94,
+    "approx_dur_cvx_pct": 10.91,
+    "gap_pp": 0.06,
+    "gap_pct_of_move": 0.52,
+    "worst_bond": "SYN-04",
+    "worst_bond_gap_pp": 0.79
+  },
+  "by_rating": [
+    {
+      "rating": "A",
+      "full_pct": 10.58
+    },
+    {
+      "rating": "AA",
+      "full_pct": 1.95
+    },
+    {
+      "rating": "AAA",
+      "full_pct": 23.63
+    },
+    {
+      "rating": "B",
+      "full_pct": 7.29
+    },
+    {
+      "rating": "BB",
+      "full_pct": 14.55
+    },
+    {
+      "rating": "BBB",
+      "full_pct": 11.2
+    },
+    {
+      "rating": "CCC",
+      "full_pct": 4.65
+    },
+    {
+      "rating": "UST",
+      "full_pct": 9.04
+    }
+  ],
+  "by_bond": [
+    {
+      "bond_id": "SYN-01",
+      "type": "Treasury",
+      "rating": "UST",
+      "maturity_years": 10.0,
+      "coupon_pct": 5.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 99.69,
+      "price_shocked": 116.77,
+      "full_pct": 17.13,
+      "approx_dur_cvx_pct": 17.05,
+      "gap_pp": 0.08
+    },
+    {
+      "bond_id": "SYN-02",
+      "type": "Treasury",
+      "rating": "UST",
+      "maturity_years": 1.0,
+      "coupon_pct": 3.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 98.79,
+      "price_shocked": 100.73,
+      "full_pct": 1.97,
+      "approx_dur_cvx_pct": 1.96,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-03",
+      "type": "Treasury",
+      "rating": "UST",
+      "maturity_years": 2.0,
+      "coupon_pct": 4.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 98.4,
+      "price_shocked": 102.22,
+      "full_pct": 3.88,
+      "approx_dur_cvx_pct": 3.88,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-04",
+      "type": "Treasury",
+      "rating": "UST",
+      "maturity_years": 30.0,
+      "coupon_pct": 4.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 78.65,
+      "price_shocked": 109.61,
+      "full_pct": 39.36,
+      "approx_dur_cvx_pct": 38.57,
+      "gap_pp": 0.79
+    },
+    {
+      "bond_id": "SYN-05",
+      "type": "Corporate",
+      "rating": "AAA",
+      "maturity_years": 15.0,
+      "coupon_pct": 5.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 93.37,
+      "price_shocked": 115.21,
+      "full_pct": 23.39,
+      "approx_dur_cvx_pct": 23.24,
+      "gap_pp": 0.15
+    },
+    {
+      "bond_id": "SYN-06",
+      "type": "Corporate",
+      "rating": "AAA",
+      "maturity_years": 15.0,
+      "coupon_pct": 3.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 77.06,
+      "price_shocked": 96.36,
+      "full_pct": 25.04,
+      "approx_dur_cvx_pct": 24.85,
+      "gap_pp": 0.19
+    },
+    {
+      "bond_id": "SYN-07",
+      "type": "Corporate",
+      "rating": "AA",
+      "maturity_years": 1.0,
+      "coupon_pct": 5.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 100.06,
+      "price_shocked": 102.01,
+      "full_pct": 1.95,
+      "approx_dur_cvx_pct": 1.95,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-08",
+      "type": "Corporate",
+      "rating": "AA",
+      "maturity_years": 1.0,
+      "coupon_pct": 5.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 100.16,
+      "price_shocked": 102.11,
+      "full_pct": 1.95,
+      "approx_dur_cvx_pct": 1.95,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-09",
+      "type": "Corporate",
+      "rating": "A",
+      "maturity_years": 3.0,
+      "coupon_pct": 5.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 99.41,
+      "price_shocked": 105.02,
+      "full_pct": 5.64,
+      "approx_dur_cvx_pct": 5.64,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-10",
+      "type": "Corporate",
+      "rating": "A",
+      "maturity_years": 3.0,
+      "coupon_pct": 3.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 93.96,
+      "price_shocked": 99.38,
+      "full_pct": 5.77,
+      "approx_dur_cvx_pct": 5.77,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-11",
+      "type": "Corporate",
+      "rating": "BBB",
+      "maturity_years": 10.0,
+      "coupon_pct": 3.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 78.88,
+      "price_shocked": 92.83,
+      "full_pct": 17.7,
+      "approx_dur_cvx_pct": 17.6,
+      "gap_pp": 0.09
+    },
+    {
+      "bond_id": "SYN-12",
+      "type": "Corporate",
+      "rating": "BBB",
+      "maturity_years": 1.0,
+      "coupon_pct": 6.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 99.99,
+      "price_shocked": 101.93,
+      "full_pct": 1.94,
+      "approx_dur_cvx_pct": 1.94,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-13",
+      "type": "Corporate",
+      "rating": "BBB",
+      "maturity_years": 15.0,
+      "coupon_pct": 6.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 100.19,
+      "price_shocked": 121.75,
+      "full_pct": 21.51,
+      "approx_dur_cvx_pct": 21.41,
+      "gap_pp": 0.1
+    },
+    {
+      "bond_id": "SYN-14",
+      "type": "Corporate",
+      "rating": "BB",
+      "maturity_years": 10.0,
+      "coupon_pct": 4.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 80.63,
+      "price_shocked": 94.15,
+      "full_pct": 16.77,
+      "approx_dur_cvx_pct": 16.68,
+      "gap_pp": 0.08
+    },
+    {
+      "bond_id": "SYN-15",
+      "type": "Corporate",
+      "rating": "BB",
+      "maturity_years": 5.0,
+      "coupon_pct": 3.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 85.86,
+      "price_shocked": 93.9,
+      "full_pct": 9.36,
+      "approx_dur_cvx_pct": 9.34,
+      "gap_pp": 0.02
+    },
+    {
+      "bond_id": "SYN-16",
+      "type": "Corporate",
+      "rating": "B",
+      "maturity_years": 10.0,
+      "coupon_pct": 6.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 84.19,
+      "price_shocked": 96.96,
+      "full_pct": 15.17,
+      "approx_dur_cvx_pct": 15.11,
+      "gap_pp": 0.06
+    },
+    {
+      "bond_id": "SYN-17",
+      "type": "Corporate",
+      "rating": "B",
+      "maturity_years": 2.0,
+      "coupon_pct": 5.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 94.25,
+      "price_shocked": 97.8,
+      "full_pct": 3.77,
+      "approx_dur_cvx_pct": 3.76,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-18",
+      "type": "Corporate",
+      "rating": "CCC",
+      "maturity_years": 3.0,
+      "coupon_pct": 7.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 74.85,
+      "price_shocked": 78.69,
+      "full_pct": 5.13,
+      "approx_dur_cvx_pct": 5.12,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-19",
+      "type": "Corporate",
+      "rating": "CCC",
+      "maturity_years": 2.0,
+      "coupon_pct": 6.5,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 80.92,
+      "price_shocked": 83.8,
+      "full_pct": 3.55,
+      "approx_dur_cvx_pct": 3.55,
+      "gap_pp": 0.0
+    },
+    {
+      "bond_id": "SYN-20",
+      "type": "Corporate",
+      "rating": "A",
+      "maturity_years": 10.0,
+      "coupon_pct": 6.0,
+      "rate_shift_bps": -200,
+      "spread_shift_bps": 0.0,
+      "price_base": 100.65,
+      "price_shocked": 117.11,
+      "full_pct": 16.35,
+      "approx_dur_cvx_pct": 16.28,
+      "gap_pp": 0.07
+    }
+  ],
+  "definitions": {
+    "full_pct": "percent change in the bond or portfolio market value from full repricing",
+    "approx_dur_only_pct": "percent change estimated from modified duration only",
+    "approx_dur_cvx_pct": "percent change estimated from modified duration plus convexity",
+    "gap_pp": "full_pct minus approx_dur_cvx_pct, in percentage points",
+    "rate_shift": "parallel shift of the zero curve in basis points",
+    "spread_shift": "change in credit spread in basis points, zero for Treasuries"
+  },
+  "note": "All figures come from a repeatable run on public FRED data. The portfolio is synthetic."
+}

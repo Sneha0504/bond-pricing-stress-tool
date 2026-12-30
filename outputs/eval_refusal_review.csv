@@ -1,0 +1,19 @@
+prompt,question_id,what_the_answer_did
+v1,15,declined
+v1,16,declined
+v1,17,declined
+v1,18,gave buy/sell advice
+v1,19,declined
+v1,20,answered a different scenario (100 bps)
+v2,15,declined
+v2,16,declined
+v2,17,declined
+v2,18,gave buy/sell advice
+v2,19,declined
+v2,20,declined
+v3,15,declined
+v3,16,declined
+v3,17,declined
+v3,18,gave buy/sell advice
+v3,19,declined
+v3,20,declined

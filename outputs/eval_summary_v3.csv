@@ -1,0 +1,15 @@
+metric,value
+prompt,v3
+model,openai/gpt-oss-20b
+total_questions,20
+errors,0
+grounded_count,11
+grounded_denominator_non_refused,15
+rounded_figures,1
+expected_present_count,12
+answerable_total,14
+over_refusals,0
+correct_refusals,5
+not_answerable_total,6
+overall_correct,15
+overall_pct,75.0

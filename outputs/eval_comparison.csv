@@ -1,0 +1,4 @@
+prompt,overall_correct,grounded_count,rounded_figures,expected_present,correct_refusals
+v1,7,11,18,10,0
+v2,11,16,1,12,0
+v3,15,11,1,12,5

@@ -1,0 +1,11 @@
+metric,value
+num_bonds,20
+non_estimate_worst_scenario,rate_up_200
+non_estimate_worst_full_pct,-9.0224
+non_estimate_worst_approx_dur_cvx_pct,-8.9659
+non_estimate_worst_gap_pp,-0.0565
+non_estimate_worst_gap_pct_of_move,-0.63
+widen_2020_as_built_full_pct,-12.3429
+widen_2020_as_built_gap_pct_of_move,-3.78
+widen_2020_gap_share_min,0.82
+widen_2020_gap_share_max,3.78

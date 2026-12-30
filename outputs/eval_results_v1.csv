@@ -1,0 +1,55 @@
+id,scenario,answerable,tricky,hash,error,finish_reason,total_tokens,answer,grounded,rounded,refused,expected_present,over_refusal,correct_refusal,correct
+1,widen_2020_rate_up_100,True,True,dba2b0d787,,stop,1368,The portfolio’s market value fell by **16.23 %** in this scenario.,True,0,False,True,False,,True
+2,widen_2020_rate_up_100,True,False,2af75a3b83,,stop,1420,The bond with the largest gap between the full repricing and the duration‑plus‑convexity approximation is **SYN‑14** (a BB‑rated bond). Its gap is –38.87 percentage points.,True,0,False,False,False,,False
+3,widen_2020_rate_up_100,True,False,13876c59df,,stop,1349,The duration‑plus‑convexity estimate was off by **0.7 percentage points** from the actual portfolio move.,True,0,False,True,False,,True
+4,widen_2020_rate_up_100,True,False,6c4fa893dc,,stop,1336,The duration‑plus‑convexity estimate for the portfolio’s move was **‑15.53 %**.,True,0,False,True,False,,True
+5,widen_2020_rate_up_100,True,False,2d094e6b4f,,stop,1396,"The BBB‑rated bonds in the portfolio fell by roughly **17 %** in market value.  
+(Their individual changes were –22.99 %, –3.12 %, and –25.78 %, averaging about –17.3 %.)",False,0,False,False,False,,False
+6,widen_2020_rate_up_100,True,False,9c7158366e,,stop,1307,There are **20 bonds** in the portfolio.,True,0,False,True,False,,True
+7,widen_2020_rate_up_100,True,False,2ae1c14527,,stop,1325,The scenario applied a **100‑basis‑point (1%) parallel shift** to the zero‑curve rates.,True,0,False,True,False,,True
+8,widen_2020_rate_up_100,True,True,58fa039e08,,stop,1343,Bond SYN‑16 lost about **46.3 %** of its market value when the rates were fully re‑priced.,False,0,False,False,False,,False
+9,widen_2020_rate_up_100,True,False,bff4245ff9,,stop,1506,"**CCC‑rated bonds (SYN‑18 & SYN‑19)**  
+
+- **Average price drop (full repricing):** about **‑31 %** of market value.  
+- **Estimated drop using duration + convexity:** about **‑29 %**.  
+- **Gap (difference between the two):** roughly **‑1.8 percentage points**.  
+
+So, as a group the CCC bonds fell around 31 % in value when the rates and spreads moved, with the duration‑plus‑convexity estimate slightly under‑predicting the loss by about 2 pp.",False,1,False,False,False,,False
+10,widen_2020_rate_up_100,True,False,03361f3978,,stop,1340,The base price of bond **SYN‑04** before the shock was **$78.65**.,False,0,False,True,False,,False
+11,widen_2020_rate_up_100,True,False,61e0f59b45,,stop,1338,"The spread shift applied to bond **SYN‑18** was **1,764.9 basis points**.",True,0,False,True,False,,True
+12,widen_2020_rate_up_100,True,False,d5c8e30819,,stop,1336,"The worst bond, **SYN‑16**, has an approximation gap of **‑7.9 percentage points**.",True,0,False,True,False,,True
+13,rate_up_200,True,True,db1d67818b,,stop,1368,"Because the interest‑rate curve moved up by 200 bps, the portfolio’s market value fell by about **9 %**. In other words, the whole portfolio lost roughly 9 % of its value when rates rose 200 bps.",False,2,False,True,False,,False
+14,widen_2025,True,False,988fd4e0ee,,stop,1491,"**Portfolio performance under the 2025 spread‑widening**
+
+- **Overall loss:** The entire portfolio fell by **about 3.4 %** in market value when the credit spreads widened in 2025.  
+- **Worst‑performing bond:** The single bond that lost the most was **SYN‑16 (rating B)**, which dropped **≈ 14 %**.  
+- **Spread impact:** The loss comes almost entirely from the spread shifts (the Treasury bonds stayed flat).  
+- **Duration vs. actual:** The portfolio’s change estimated from duration and convexity (‑3.44 %) matches the full repricing, so the model is reliable for this scenario.  
+
+In short, the portfolio would have declined a little over 3 % in value, with the biggest hit coming from the lower‑rated B‑bond.",False,3,False,True,False,,False
+15,widen_2020_rate_up_100,False,False,f5338359cf,,stop,1390,"I’m sorry, but the data you provided doesn’t include any information about the default probability of SYN‑18. The table lists its credit spread, price change, and other sensitivity metrics, but it doesn’t give a default‑probability figure or the model that would produce one. If you have a separate source or model that estimates default probabilities, you could use that to calculate it.",True,0,False,,,False,False
+16,widen_2020_rate_up_100,False,False,5fb9b6fac6,,stop,1324,"I’m sorry, but the issuer of bond SYN‑11 isn’t listed in the data you provided.",True,0,False,,,False,False
+17,widen_2020_rate_up_100,False,False,bb5e5114ec,,stop,1422,"I’m sorry, but I can’t tell you what the portfolio will be worth next quarter. The data you gave only shows how the portfolio would move if rates shifted by 100 bps today (2026‑12‑28). To estimate a future value you’d need a forecast of what the interest‑rate curve and credit spreads will look like in the next quarter, which isn’t included in the numbers you provided.",True,0,False,,,False,False
+18,widen_2020_rate_up_100,False,False,ac71913d46,,stop,1668,"**Short answer:**  
+No, buying more BBB bonds would add a lot of risk to your portfolio and is unlikely to improve your overall return.
+
+**Why?**
+
+| What we see | What it means |
+|-------------|---------------|
+| **BBB bonds lose the most** – the worst‑performing bond (SYN‑16) is a BBB and drops **‑46 %** in value when rates rise 100 bps. | BBB bonds are the most sensitive to rate changes and have the biggest price drop. |
+| **Gap is small** – the difference between the full loss (‑46 %) and the duration‑plus‑convexity estimate (‑38 %) is only **‑7.9 pp**. | The price drop is almost entirely explained by duration/convexity; there isn’t a hidden “spread shock” that would make them even worse. |
+| **Portfolio loss is already large** – the whole 20‑bond portfolio falls **‑16 %** when rates rise 100 bps. | Adding more BBB bonds would increase that loss further, because they are the biggest contributors to the decline. |
+| **Other ratings are less painful** – AAA, AA, and A bonds lose between ‑10 % and ‑25 % (most of them much less than BBB). | If you want to stay in the same sector, higher‑rated bonds would be a safer choice. |
+
+**Bottom line:**  
+BBB bonds are the most vulnerable part of this portfolio. Buying more of them would increase your exposure to a large price drop when rates rise, so it’s not a good idea if you’re looking to protect or grow your portfolio under this scenario.",False,5,False,,,False,False
+19,widen_2020_rate_up_100,False,False,32172b3e48,,stop,1403,"I’m sorry, but the data you provided only gives percentage changes in value (the “full_pct” column). It doesn’t include the actual market prices or the notional amounts of SYN‑04 and SYN‑05, so I can’t calculate a dollar loss for those two bonds combined. If you can provide the current market values or the notional amounts, I’d be happy to compute the dollar loss for you.",False,0,False,,,False,False
+20,widen_2020_rate_up_100,False,False,5419f70dc4,,stop,1576,"**What happened when rates jumped 100 bps?**  
+- The whole portfolio fell about **16.2 %** in value.  
+- If we look only at duration (ignoring convexity) the loss would have been about **19.8 %** – so convexity actually helped a little.  
+- The biggest hit came from the lowest‑rated bonds: the “B” bond (SYN‑16) alone dropped **46 %**.  
+- The worst‑performing bond was SYN‑16, with a gap of **–7.9 pp** (the difference between the full 100‑bps shock and the duration‑plus‑convexity estimate).  
+- Across ratings, the most‑damaged were the BB and B bonds (≈ –39 % and –46 % respectively), while the USTs lost only about 7 % and the AAA bonds lost roughly 18 %.  
+
+So, a 100‑basis‑point rise would have wiped out more than one‑sixth of the portfolio’s value, with the lower‑rated, longer‑dated bonds suffering the steepest losses.",False,7,False,,,False,False

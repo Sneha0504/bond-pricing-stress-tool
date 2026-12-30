@@ -1,0 +1,11 @@
+category,samples,false_accept_pct
+"percent, 2 decimals, -20..20",3000,2.8
+"percent, 1 decimal, -20..20",3000,6.2
+"percent, whole, -50..50",3000,6.9
+"basis points, 0..2000",3000,0.2
+"price, 2 decimals, 80..110",3000,0.9
+"bonds count, 1..40",3000,2.3
+"years, 1..40",3000,16.3
+"dollars, up to 50 million",3000,0.0
+"spelled out percent, 1..19",3000,4.9
+"year, 1990..2030",3000,4.7
